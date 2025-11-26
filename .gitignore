@@ -1,0 +1,10 @@
+
+node_modules/
+/.next
+dist/
+npm-debug.log
+yarn-error.log
+pnpm-lock.yaml
+package-lock.json
+.env
+bookvibeonline-firebase-adminsdk.json
