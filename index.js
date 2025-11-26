@@ -37,7 +37,8 @@ const verifyFireBaseToken = async (req, res, next) => {
   }
 };
 
-const uri = `mongodb+srv://${process.env.MONGO_USER}:${process.env.MONGO_PASS}@cluster0.636pevp.mongodb.net/?appName=Cluster0`;
+const uri = `mongodb+srv://${process.env.MONGO_USER}:${process.env.MONGO_PASS}@cluster0.636pevp.mongodb.net/bookVibeDB?retryWrites=true&w=majority&appName=Cluster0`;
+
 const client = new MongoClient(uri, {
   serverApi: {
     version: ServerApiVersion.v1,
